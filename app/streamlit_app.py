@@ -550,37 +550,6 @@ elif "📊" in page:
                     _show_batch_results(df_results)
 
 
-        for at in autotexts:
-            at.set_color("white"); at.set_fontsize(10); at.set_fontweight("bold")
-        centre = plt.Circle((0, 0), 0.55, fc="#0d1120")
-        ax.add_patch(centre)
-        ax.set_title("Sentiment Split", color="#e2e8f0", fontsize=11)
-        st.pyplot(fig, use_container_width=True)
-
-    with col_table:
-        st.markdown('<div class="sec-title">Results Preview</div>', unsafe_allow_html=True)
-        disp_cols = ["tweet_raw", "prediction", "confidence"]
-        if "vader_prediction" in df.columns:
-            disp_cols.append("vader_prediction")
-        st.dataframe(
-            df[disp_cols].head(20).rename(columns={
-                "tweet_raw": "Tweet", "prediction": "Sentiment",
-                "confidence": "Confidence", "vader_prediction": "VADER",
-            }),
-            use_container_width=True, height=280,
-        )
-
-    # Download
-    csv_buf = io.StringIO()
-    df.to_csv(csv_buf, index=False)
-    st.download_button(
-        "⬇️ Download Full Results CSV",
-        csv_buf.getvalue(),
-        file_name="sentiment_results.csv",
-        mime="text/csv",
-    )
-
-
 # ─────────────────────────────────────────────────────────────────────────────
 # PAGE 3 — EDA & Insights
 # ─────────────────────────────────────────────────────────────────────────────
