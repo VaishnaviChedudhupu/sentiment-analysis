@@ -1,0 +1,21 @@
+# ============================================================
+#  Twitter Sentiment Analysis — Requirements
+#  Python 3.10+
+#  Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Core Data Science ────────────────────────────────────────
+numpy
+pandas
+scipy
+scikit-learn
+nltk
+matplotlib
+seaborn
+wordcloud
+streamlit
+tqdm
+joblib
+vaderSentiment
+ipykernel
+jupyter

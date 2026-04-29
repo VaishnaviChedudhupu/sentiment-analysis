@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1,Neg_F1,Neu_F1,Pos_F1
+VADER,36.0,33.34,33.33,22.86,43.84
+Logistic Regression,97.33,97.3,97.44,96.15,98.31
+Multinomial NB,98.67,98.49,97.44,98.04,100.0

@@ -1,0 +1,113 @@
+# ============================================================
+#  Twitter Sentiment Analysis — .gitignore
+# ============================================================
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+.env/
+virtualenv/
+
+# ── Distribution / Packaging ─────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data files (large — use Git LFS or store externally) ─────
+data/raw/*.csv
+data/processed/*.csv
+data/processed/splits/
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/splits/.gitkeep
+
+# ── Trained Models ───────────────────────────────────────────
+models/*.pkl
+
+# Keep folder structure
+!models/.gitkeep
+
+# ── Output Figures & Reports ─────────────────────────────────
+outputs/figures/*.png
+outputs/reports/*.csv
+outputs/reports/*.txt
+
+# Keep folder structure
+!outputs/figures/.gitkeep
+!outputs/reports/.gitkeep
+
+# ── Streamlit Cache ──────────────────────────────────────────
+.streamlit/
+__streamlit_cache__/
+
+# ── OS Files ─────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ── Environment Variables ────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+log/
+
+# ── Coverage & Testing ───────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── MyPy ─────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Temporary Files ──────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig

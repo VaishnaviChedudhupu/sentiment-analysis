@@ -1,0 +1,375 @@
+tweet_id,text,sentiment,cleaned_text,token_count,tweet_length
+1000000222,Just completed my first 5K run! So proud and excited! 🏃 #running,positive,completed first run proud excited running,6,64
+1000000041,Awesome customer service from @Amazon today! Will definitely return!,positive,awesome customer service today definitely return,6,68
+1000000568,Failed my exam after studying so hard. Feeling completely devastated 😢,negative,failed exam studying hard feeling completely devastated,7,70
+1000000315,Awesome customer service from @helpdesk today! Will definitely return!,positive,awesome customer service today definitely return,6,70
+1000000529,Another sleepless night. Feeling drained and completely hopeless 😔 #random,negative,another sleepless night feeling drained completely hopeless random,8,74
+1000000117,Big shoutout to @Netflix for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,67
+1000000297,New episode of Breaking Bad is out and it's absolutely brilliant! 🔥,positive,new episode breaking bad absolutely brilliant,6,67
+1000000121,Spent the day with family and couldn't be happier 😊 #family #love,positive,spent day family happier family love,6,65
+1000000905,Switched to a new coffee brand this week. Still getting used to it. ☕,neutral,switched new coffee brand week still getting used,8,69
+1000000367,My headphones stopped working after just 2 days. Total waste of money 😡 #trending,negative,headphone stopped working day total waste money trending,8,81
+1000000423,So tired of all the negativity and drama everywhere. Exhausted 😔 #random,negative,tired negativity drama everywhere exhausted random,6,72
+1000000527,Overcharged at the gym and they refuse to give a refund. Awful! #life,negative,overcharged gym refuse give refund awful life,7,69
+1000000777,Just finished my lunch break. Back to work now. #mood,neutral,finished lunch break back work mood,6,53
+1000000873,Changed my phone wallpaper today. Needed something different.,neutral,changed phone wallpaper today needed something different,7,61
+1000000364,Can't believe how terrible the service was at @Amazon. Avoid at all costs!,negative,believe terrible service avoid cost,5,74
+1000000892,Attended a seminar on AI today. Had some useful information.,neutral,attended seminar today useful information,5,60
+1000000978,"Waiting at the doctor's office. Routine checkup, nothing special. #mood",neutral,waiting doctor office routine checkup nothing special mood,8,71
+1000000503,The app keeps crashing and losing all my progress. So angry right now!,negative,app keep crashing losing progress angry right,7,70
+1000000930,The weekend is coming up. Not sure what I'll be doing yet.,neutral,weekend coming sure yet,4,58
+1000000694,Just woke up. Thinking about what to have for breakfast today. #mood,neutral,woke thinking breakfast today mood,5,68
+1000000687,Just finished my lunch break. Back to work now. #life,neutral,finished lunch break back work life,6,53
+1000000363,My watch stopped working after just 2 days. Total waste of money 😡 #mood,negative,watch stopped working day total waste money mood,8,72
+1000000688,Reading about technology lately. Interesting subject to look into. #random,neutral,reading technology lately interesting subject look random,7,74
+1000000278,New episode of The Crown is out and it's absolutely brilliant! 🔥,positive,new episode crown absolutely brilliant,5,64
+1000000102,Coffee + good music + sunshine = perfect morning ☕ #food,positive,coffee good music sunshine perfect morning food,7,56
+1000000280,Just got promoted at work! Hard work really does pay off 🙌 #career,positive,got promoted work hard work really pay career,8,66
+1000000038,Finally got my bag! Best purchase ever! So happy right now 🎉 #life,positive,finally got bag best purchase ever happy right life,9,66
+1000000780,Meeting scheduled for 3pm. Need to prepare my notes before then.,neutral,meeting scheduled 3pm need prepare note,6,64
+1000000534,So tired of all the negativity and drama everywhere. Exhausted 😔 #life,negative,tired negativity drama everywhere exhausted life,6,70
+1000000749,Heading to the grocery store to pick up a few things. Normal Tuesday ☕,neutral,heading grocery store pick thing normal tuesday,7,70
+1000000755,"Waiting at the doctor's office. Routine checkup, nothing special. #vibes",neutral,waiting doctor office routine checkup nothing special vibe,8,72
+1000000368,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #daily,negative,terrible weather ruining weekend plan frustrating daily,7,72
+1000000959,Working from home today. Another regular day at the desk. #2024,neutral,working home today another regular day desk 2024,8,63
+1000000858,The traffic today was about average. Nothing unusual to report. #vibes,neutral,traffic today average nothing unusual report vibe,7,70
+1000000574,The biryani was cold and tasteless. Will never order from there again 🤢,negative,biryani cold tasteless never order,5,71
+1000000190,Thankful for all the wonderful people in my life ❤️ #blessed #random,positive,thankful wonderful people life blessed random,6,68
+1000000948,The train was on time today. Arrived as expected. #trending,neutral,train time today arrived expected trending,6,59
+1000000348,My phone stopped working after just 2 days. Total waste of money 😡 #trending,negative,phone stopped working day total waste money trending,8,76
+1000000565,Can't believe how terrible the service was at @Flipkart. Avoid at all costs!,negative,believe terrible service avoid cost,5,76
+1000000584,Customer support was rude and unhelpful. Completely unacceptable behavior!,negative,customer support rude unhelpful completely unacceptable behavior,7,74
+1000000070,Surprise birthday party was a huge success! Best day ever 🎂 #birthday,positive,surprise birthday party huge success best day ever birthday,9,69
+1000000144,Finally got my shoes! Best purchase ever! So happy right now 🎉 #mood,positive,finally got shoe best purchase ever happy right mood,9,68
+1000000585,Lost my wallet and phone in the same day. Could this get any worse? 😭,negative,lost wallet phone day could get worse,7,69
+1000000425,Broke my favorite laptop today. Just my luck. Nothing goes right 😞,negative,broke favorite laptop today luck nothing go right,8,66
+1000000878,Watched the news this morning. Lots of things happening in the world.,neutral,watched news morning lot thing happening world,7,69
+1000000326,Finally got my camera! Best purchase ever! So happy right now 🎉 #mood,positive,finally got camera best purchase ever happy right mood,9,69
+1000000214,Big shoutout to @Amazon for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,66
+1000000536,Worst experience ever at the cafe. Never going back! So disappointed 😤 #daily,negative,worst experience ever cafe never going back disappointed daily,9,77
+1000000486,Another sleepless night. Feeling drained and completely hopeless 😔 #mood,negative,another sleepless night feeling drained completely hopeless mood,8,72
+1000000976,Rain outside today. Might stay in and read something #thoughts,neutral,rain outside today might stay read something thought,8,62
+1000000292,The weather is absolutely gorgeous today! Perfect day for a walk ☀️,positive,weather absolutely gorgeous today perfect day walk,7,67
+1000000886,Reading about healthcare lately. Interesting subject to look into. #random,neutral,reading healthcare lately interesting subject look random,7,74
+1000000578,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #food,negative,stuck traffic hour absolutely ridiculous food,6,67
+1000000831,Rain outside today. Might stay in and read something #vibes,neutral,rain outside today might stay read something vibe,8,59
+1000000825,Just finished my lunch break. Back to work now. #2024,neutral,finished lunch break back work 2024,6,53
+1000000009,Thankful for all the wonderful people in my life ❤️ #blessed #trending,positive,thankful wonderful people life blessed trending,6,70
+1000000509,Disappointed with the quality after all the hype. Not worth it at all 👎,negative,disappointed quality hype worth,4,71
+1000000870,Just updated my resume. Looking at a few options for the future. #vibes,neutral,updated resume looking option future vibe,6,71
+1000000078,Awesome customer service from @Netflix today! Will definitely return!,positive,awesome customer service today definitely return,6,69
+1000000808,The new update for the app is available. Will check it out later. #mood,neutral,new update app available check later mood,7,71
+1000000376,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #vibes,negative,terrible weather ruining weekend plan frustrating vibe,7,72
+1000000492,My laptop stopped working after just 2 days. Total waste of money 😡 #food,negative,laptop stopped working day total waste money food,8,73
+1000000664,Flight delayed for 6 hours with no explanation. Terrible airline! ✈️,negative,flight delayed hour explanation terrible airline,6,68
+1000000211,Had an incredible time at the airport today! Highly recommend it! ❤️,positive,incredible time airport today highly recommend,6,68
+1000000913,Tried a new recipe today. It turned out different from what I expected.,neutral,tried new recipe today turned different expected,7,71
+1000000662,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #thoughts,negative,stuck traffic hour absolutely ridiculous thought,6,71
+1000000774,Just woke up. Thinking about what to have for breakfast today. #life,neutral,woke thinking breakfast today life,5,68
+1000000506,Overcharged at the restaurant and they refuse to give a refund. Awful! #vibes,negative,overcharged restaurant refuse give refund awful vibe,7,77
+1000000232,My team just won the match! We are the champions! 🏆 #tech,positive,team match champion tech,4,57
+1000000857,Just updated my resume. Looking at a few options for the future. #random,neutral,updated resume looking option future random,6,72
+1000000233,Coffee + good music + sunshine = perfect morning ☕ #life,positive,coffee good music sunshine perfect morning life,7,56
+1000000237,Coffee + good music + sunshine = perfect morning ☕ #vibes,positive,coffee good music sunshine perfect morning vibe,7,57
+1000000848,Checked the weather forecast. Looks like a mixed week ahead. #random,neutral,checked weather forecast look like mixed week ahead random,9,68
+1000000445,Another sleepless night. Feeling drained and completely hopeless 😔 #2024,negative,another sleepless night feeling drained completely hopeless 2024,8,72
+1000000859,Working from home today. Another regular day at the desk. #life,neutral,working home today another regular day desk life,8,63
+1000000403,My watch stopped working after just 2 days. Total waste of money 😡 #daily,negative,watch stopped working day total waste money daily,8,73
+1000000556,Overcharged at the hotel and they refuse to give a refund. Awful! #trending,negative,overcharged hotel refuse give refund awful trending,7,75
+1000000318,Just finished The Power of Now and wow... what a masterpiece! 📚 #reading #thoughts,positive,finished power wow masterpiece reading thought,6,82
+1000000146,Finally got my laptop! Best purchase ever! So happy right now 🎉 #2024,positive,finally got laptop best purchase ever happy right 2024,9,69
+1000000048,Can't stop smiling after watching Top Gun! Must watch!! 😊 #tech,positive,stop smiling watching top gun must watch tech,8,63
+1000000895,Cooked ramen for the first time. It was an okay experience. #2024,neutral,cooked ramen first time okay experience 2024,7,65
+1000000539,So tired of all the negativity and drama everywhere. Exhausted 😔 #tech,negative,tired negativity drama everywhere exhausted tech,6,70
+1000000573,Received the wrong order and now nobody is responding to my complaint 😤,negative,received wrong order nobody responding complaint,6,71
+1000000566,So tired of all the negativity and drama everywhere. Exhausted 😔 #trending,negative,tired negativity drama everywhere exhausted trending,6,74
+1000000939,Working from home today. Another regular day at the desk. #thoughts,neutral,working home today another regular day desk thought,8,67
+1000000702,Working from home today. Another regular day at the desk. #food,neutral,working home today another regular day desk food,8,63
+1000000736,Working from home today. Another regular day at the desk. #mood,neutral,working home today another regular day desk mood,8,63
+1000000016,Delicious homemade sandwich for dinner tonight! Love cooking 🍽️ #tech,positive,delicious homemade sandwich dinner tonight love cooking tech,8,69
+1000000053,Just had the most amazing pizza ever! Absolutely loved it! 😍 #random,positive,amazing pizza ever absolutely loved random,6,68
+1000000373,Overcharged at the hotel and they refuse to give a refund. Awful! #life,negative,overcharged hotel refuse give refund awful life,7,71
+1000000854,The new update for the app is available. Will check it out later. #thoughts,neutral,new update app available check later thought,7,75
+1000000838,"Waiting at the doctor's office. Routine checkup, nothing special. #thoughts",neutral,waiting doctor office routine checkup nothing special thought,8,75
+1000000052,Had an incredible time at the hotel today! Highly recommend it! ❤️,positive,incredible time hotel today highly recommend,6,66
+1000000212,My team just won the match! We are the champions! 🏆 #trending,positive,team match champion trending,4,61
+1000000846,Cooked salad for the first time. It was an okay experience. #life,neutral,cooked salad first time okay experience life,7,65
+1000000984,Reading about education lately. Interesting subject to look into. #vibes,neutral,reading education lately interesting subject look vibe,7,72
+1000000028,Just had the most amazing ramen ever! Absolutely loved it! 😍 #2024,positive,amazing ramen ever absolutely loved 2024,6,66
+1000000569,So tired of all the negativity and drama everywhere. Exhausted 😔 #daily,negative,tired negativity drama everywhere exhausted daily,6,71
+1000000085,Thankful for all the wonderful people in my life ❤️ #blessed #life,positive,thankful wonderful people life blessed life,6,66
+1000000827,Reading about AI lately. Interesting subject to look into. #food,neutral,reading lately interesting subject look food,6,64
+1000000125,Coffee + good music + sunshine = perfect morning ☕ #trending,positive,coffee good music sunshine perfect morning trending,7,60
+1000000944,Working from home today. Another regular day at the desk. #daily,neutral,working home today another regular day desk daily,8,64
+1000000361,Another sleepless night. Feeling drained and completely hopeless 😔 #life,negative,another sleepless night feeling drained completely hopeless life,8,72
+1000000530,Another sleepless night. Feeling drained and completely hopeless 😔 #thoughts,negative,another sleepless night feeling drained completely hopeless thought,8,76
+1000000101,Thankful for all the wonderful people in my life ❤️ #blessed #vibes,positive,thankful wonderful people life blessed vibe,6,67
+1000000372,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #food,negative,terrible weather ruining weekend plan frustrating food,7,71
+1000000055,Delicious homemade salad for dinner tonight! Love cooking 🍽️ #2024,positive,delicious homemade salad dinner tonight love cooking 2024,8,66
+1000000076,Coffee + good music + sunshine = perfect morning ☕ #2024,positive,coffee good music sunshine perfect morning 2024,7,56
+1000000570,Another sleepless night. Feeling drained and completely hopeless 😔 #daily,negative,another sleepless night feeling drained completely hopeless daily,8,73
+1000000641,Worst experience ever at the cafe. Never going back! So disappointed 😤 #food,negative,worst experience ever cafe never going back disappointed food,9,76
+1000000087,Just had the most amazing ramen ever! Absolutely loved it! 😍 #thoughts,positive,amazing ramen ever absolutely loved thought,6,70
+1000000096,New episode of Succession is out and it's absolutely brilliant! 🔥,positive,new episode succession absolutely brilliant,5,65
+1000000098,Finally got my bag! Best purchase ever! So happy right now 🎉 #trending,positive,finally got bag best purchase ever happy right trending,9,70
+1000000553,Another sleepless night. Feeling drained and completely hopeless 😔 #tech,negative,another sleepless night feeling drained completely hopeless tech,8,72
+1000000561,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #trending,negative,stuck traffic hour absolutely ridiculous trending,6,71
+1000000985,Just updated my resume. Looking at a few options for the future. #2024,neutral,updated resume looking option future 2024,6,70
+1000000723,"Waiting at the doctor's office. Routine checkup, nothing special. #trending",neutral,waiting doctor office routine checkup nothing special trending,8,75
+1000000058,My team just won the match! We are the champions! 🏆 #vibes,positive,team match champion vibe,4,58
+1000000381,My laptop stopped working after just 2 days. Total waste of money 😡 #mood,negative,laptop stopped working day total waste money mood,8,73
+1000000605,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #random,negative,terrible weather ruining weekend plan frustrating random,7,73
+1000000257,Finally got my headphones! Best purchase ever! So happy right now 🎉 #trending,positive,finally got headphone best purchase ever happy right trending,9,77
+1000000947,Just finished my lunch break. Back to work now. #tech,neutral,finished lunch break back work tech,6,53
+1000000922,Reading about climate change lately. Interesting subject to look into. #2024,neutral,reading climate change lately interesting subject look 2024,8,76
+1000000277,Just finished The Alchemist and wow... what a masterpiece! 📚 #reading #food,positive,finished alchemist wow masterpiece reading food,6,75
+1000000158,My team just won the match! We are the champions! 🏆 #thoughts,positive,team match champion thought,4,61
+1000000735,"Waiting at the doctor's office. Routine checkup, nothing special. #tech",neutral,waiting doctor office routine checkup nothing special tech,8,71
+1000000032,Just finished 1984 and wow... what a masterpiece! 📚 #reading #2024,positive,finished 1984 wow masterpiece reading 2024,6,66
+1000000256,Coffee + good music + sunshine = perfect morning ☕ #daily,positive,coffee good music sunshine perfect morning daily,7,57
+1000000996,Checked the weather forecast. Looks like a mixed week ahead. #vibes,neutral,checked weather forecast look like mixed week ahead vibe,9,67
+1000000835,Cooked curry for the first time. It was an okay experience. #food,neutral,cooked curry first time okay experience food,7,65
+1000000123,Finally got my camera! Best purchase ever! So happy right now 🎉 #trending,positive,finally got camera best purchase ever happy right trending,9,73
+1000000035,Delicious homemade pizza for dinner tonight! Love cooking 🍽️ #thoughts,positive,delicious homemade pizza dinner tonight love cooking thought,8,70
+1000000612,Worst movie I've seen in years. Complete waste of time and money 🙄,negative,worst movie seen year complete waste time money,8,66
+1000000396,My internet has been down for 12 hours. How is this still a problem? 😠,negative,internet hour still problem,4,70
+1000000305,Big shoutout to @Flipkart for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,68
+1000000015,Thankful for all the wonderful people in my life ❤️ #blessed #mood,positive,thankful wonderful people life blessed mood,6,66
+1000000148,My team just won the match! We are the champions! 🏆 #food,positive,team match champion food,4,57
+1000000710,Just finished my lunch break. Back to work now. #food,neutral,finished lunch break back work food,6,53
+1000000686,The new update for the app is available. Will check it out later. #trending,neutral,new update app available check later trending,7,75
+1000000320,Finally got my headphones! Best purchase ever! So happy right now 🎉 #random,positive,finally got headphone best purchase ever happy right random,9,75
+1000000350,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #2024,negative,terrible weather ruining weekend plan frustrating 2024,7,71
+1000000220,This song is on repeat all day! Absolutely obsessed 🎵 #random,positive,song repeat day absolutely obsessed random,6,61
+1000000269,Just finished The Power of Now and wow... what a masterpiece! 📚 #reading #2024,positive,finished power wow masterpiece reading 2024,6,78
+1000000313,Just had the most amazing tacos ever! Absolutely loved it! 😍 #thoughts,positive,amazing taco ever absolutely loved thought,6,70
+1000000703,The train was on time today. Arrived as expected. #mood,neutral,train time today arrived expected mood,6,55
+1000000866,Cooked sandwich for the first time. It was an okay experience. #2024,neutral,cooked sandwich first time okay experience 2024,7,68
+1000000678,Cooked curry for the first time. It was an okay experience. #tech,neutral,cooked curry first time okay experience tech,7,65
+1000000258,Finally got my shoes! Best purchase ever! So happy right now 🎉 #vibes,positive,finally got shoe best purchase ever happy right vibe,9,69
+1000000327,Had an incredible time at the park today! Highly recommend it! ❤️,positive,incredible time park today highly recommend,6,65
+1000000091,Can't stop smiling after watching Top Gun! Must watch!! 😊 #thoughts,positive,stop smiling watching top gun must watch thought,8,67
+1000000541,Broke my favorite keyboard today. Just my luck. Nothing goes right 😞,negative,broke favorite keyboard today luck nothing go right,8,68
+1000000542,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #2024,negative,stuck traffic hour absolutely ridiculous 2024,6,67
+1000000822,Cooked salad for the first time. It was an okay experience. #vibes,neutral,cooked salad first time okay experience vibe,7,66
+1000000182,Just had the most amazing curry ever! Absolutely loved it! 😍 #food,positive,amazing curry ever absolutely loved food,6,66
+1000000894,Attended a seminar on education today. Had some useful information.,neutral,attended seminar education today useful information,6,67
+1000000942,The train was on time today. Arrived as expected. #food,neutral,train time today arrived expected food,6,55
+1000000547,Headache all day and nothing seems to help. Feeling absolutely awful 😩,negative,headache day nothing seems help feeling absolutely awful,8,70
+1000000236,Had an incredible time at the cafe today! Highly recommend it! ❤️,positive,incredible time cafe today highly recommend,6,65
+1000000744,Rain outside today. Might stay in and read something #food,neutral,rain outside today might stay read something food,8,58
+1000000524,Another sleepless night. Feeling drained and completely hopeless 😔 #trending,negative,another sleepless night feeling drained completely hopeless trending,8,76
+1000000543,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #mood,negative,terrible weather ruining weekend plan frustrating mood,7,71
+1000000080,Just finished Atomic Habits and wow... what a masterpiece! 📚 #reading #tech,positive,finished atomic habit wow masterpiece reading tech,7,75
+1000000903,Just updated my resume. Looking at a few options for the future. #thoughts,neutral,updated resume looking option future thought,6,74
+1000000133,Delicious homemade burger for dinner tonight! Love cooking 🍽️ #random,positive,delicious homemade burger dinner tonight love cooking random,8,69
+1000000245,Thankful for all the wonderful people in my life ❤️ #blessed #food,positive,thankful wonderful people life blessed food,6,66
+1000000912,"Waiting at the doctor's office. Routine checkup, nothing special. #random",neutral,waiting doctor office routine checkup nothing special random,8,73
+1000000177,Just had the most amazing sushi ever! Absolutely loved it! 😍 #food,positive,amazing sushi ever absolutely loved food,6,66
+1000000725,Rain outside today. Might stay in and read something #2024,neutral,rain outside today might stay read something 2024,8,58
+1000000375,So tired of all the negativity and drama everywhere. Exhausted 😔 #mood,negative,tired negativity drama everywhere exhausted mood,6,70
+1000000179,Big shoutout to @Spotify for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,67
+1000000271,Delicious homemade ramen for dinner tonight! Love cooking 🍽️ #vibes,positive,delicious homemade ramen dinner tonight love cooking vibe,8,67
+1000000270,Just had the most amazing biryani ever! Absolutely loved it! 😍 #thoughts,positive,amazing biryani ever absolutely loved thought,6,72
+1000000606,Overcharged at the airport and they refuse to give a refund. Awful! #2024,negative,overcharged airport refuse give refund awful 2024,7,73
+1000000286,Awesome customer service from @Flipkart today! Will definitely return!,positive,awesome customer service today definitely return,6,70
+1000000821,Just finished my lunch break. Back to work now. #thoughts,neutral,finished lunch break back work thought,6,57
+1000000876,Checked the weather forecast. Looks like a mixed week ahead. #mood,neutral,checked weather forecast look like mixed week ahead mood,9,66
+1000000057,So proud of myself for completing my workout today 💪 #fitness #2024,positive,proud completing workout today fitness 2024,6,67
+1000000713,Working from home today. Another regular day at the desk. #tech,neutral,working home today another regular day desk tech,8,63
+1000000902,"Waiting at the doctor's office. Routine checkup, nothing special. #daily",neutral,waiting doctor office routine checkup nothing special daily,8,72
+1000000436,Broke my favorite phone today. Just my luck. Nothing goes right 😞,negative,broke favorite phone today luck nothing go right,8,65
+1000000079,Just finished Sapiens and wow... what a masterpiece! 📚 #reading #thoughts,positive,finished sapiens wow masterpiece reading thought,6,73
+1000000289,Big shoutout to @support for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,67
+1000000234,This song is on repeat all day! Absolutely obsessed 🎵 #tech,positive,song repeat day absolutely obsessed tech,6,59
+1000000666,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #mood,negative,stuck traffic hour absolutely ridiculous mood,6,67
+1000000841,Just updated my resume. Looking at a few options for the future. #tech,neutral,updated resume looking option future tech,6,70
+1000000039,Finally got my keyboard! Best purchase ever! So happy right now 🎉 #random,positive,finally got keyboard best purchase ever happy right random,9,73
+1000000836,Reading about economics lately. Interesting subject to look into. #vibes,neutral,reading economics lately interesting subject look vibe,7,72
+1000000696,Working from home today. Another regular day at the desk. #vibes,neutral,working home today another regular day desk vibe,8,64
+1000000926,The traffic today was about average. Nothing unusual to report. #mood,neutral,traffic today average nothing unusual report mood,7,69
+1000000303,So proud of myself for completing my workout today 💪 #fitness #life,positive,proud completing workout today fitness life,6,67
+1000000476,My watch stopped working after just 2 days. Total waste of money 😡 #trending,negative,watch stopped working day total waste money trending,8,76
+1000000283,Just had the most amazing burger ever! Absolutely loved it! 😍 #mood,positive,amazing burger ever absolutely loved mood,6,67
+1000000676,Just updated my resume. Looking at a few options for the future. #life,neutral,updated resume looking option future life,6,70
+1000000069,This song is on repeat all day! Absolutely obsessed 🎵 #mood,positive,song repeat day absolutely obsessed mood,6,59
+1000000111,Can't stop smiling after watching Dune! Must watch!! 😊 #food,positive,stop smiling watching dune must watch food,7,60
+1000000885,Reading about sports lately. Interesting subject to look into. #2024,neutral,reading sport lately interesting subject look 2024,7,68
+1000000097,Delicious homemade curry for dinner tonight! Love cooking 🍽️ #trending,positive,delicious homemade curry dinner tonight love cooking trending,8,70
+1000000931,Just woke up. Thinking about what to have for breakfast today. #vibes,neutral,woke thinking breakfast today vibe,5,69
+1000000962,Attended a seminar on economics today. Had some useful information.,neutral,attended seminar economics today useful information,6,67
+1000000844,The traffic today was about average. Nothing unusual to report. #daily,neutral,traffic today average nothing unusual report daily,7,70
+1000000252,Coffee + good music + sunshine = perfect morning ☕ #mood,positive,coffee good music sunshine perfect morning mood,7,56
+1000000940,Cooked sandwich for the first time. It was an okay experience. #life,neutral,cooked sandwich first time okay experience life,7,68
+1000000785,Just finished my lunch break. Back to work now. #random,neutral,finished lunch break back work random,6,55
+1000000154,My team just won the match! We are the champions! 🏆 #mood,positive,team match champion mood,4,57
+1000000923,Just updated my resume. Looking at a few options for the future. #mood,neutral,updated resume looking option future mood,6,70
+1000000639,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #daily,negative,stuck traffic hour absolutely ridiculous daily,6,68
+1000000747,Just finished my lunch break. Back to work now. #vibes,neutral,finished lunch break back work vibe,6,54
+1000000956,Attended a seminar on technology today. Had some useful information.,neutral,attended seminar technology today useful information,6,68
+1000000860,Just woke up. Thinking about what to have for breakfast today. #2024,neutral,woke thinking breakfast today 2024,5,68
+1000000044,Just finished 1984 and wow... what a masterpiece! 📚 #reading #tech,positive,finished 1984 wow masterpiece reading tech,6,66
+1000000295,Thankful for all the wonderful people in my life ❤️ #blessed #tech,positive,thankful wonderful people life blessed tech,6,66
+1000000161,Finally got my phone! Best purchase ever! So happy right now 🎉 #vibes,positive,finally got phone best purchase ever happy right vibe,9,69
+1000000927,The traffic today was about average. Nothing unusual to report. #food,neutral,traffic today average nothing unusual report food,7,69
+1000000003,Just finished 1984 and wow... what a masterpiece! 📚 #reading #life,positive,finished 1984 wow masterpiece reading life,6,66
+1000000441,Can't believe how terrible the service was at @Spotify. Avoid at all costs!,negative,believe terrible service avoid cost,5,75
+1000000648,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #life,negative,terrible weather ruining weekend plan frustrating life,7,71
+1000000429,Worst experience ever at the airport. Never going back! So disappointed 😤 #random,negative,worst experience ever airport never going back disappointed random,9,81
+1000000609,Worst experience ever at the hotel. Never going back! So disappointed 😤 #vibes,negative,worst experience ever hotel never going back disappointed vibe,9,78
+1000000202,Finally got my laptop! Best purchase ever! So happy right now 🎉 #thoughts,positive,finally got laptop best purchase ever happy right thought,9,73
+1000000011,Thankful for all the wonderful people in my life ❤️ #blessed #thoughts,positive,thankful wonderful people life blessed thought,6,70
+1000000477,My bag stopped working after just 2 days. Total waste of money 😡 #mood,negative,bag stopped working day total waste money mood,8,70
+1000000988,Rain outside today. Might stay in and read something #mood,neutral,rain outside today might stay read something mood,8,58
+1000000331,Finally got my laptop! Best purchase ever! So happy right now 🎉 #daily,positive,finally got laptop best purchase ever happy right daily,9,70
+1000000248,Coffee + good music + sunshine = perfect morning ☕ #random,positive,coffee good music sunshine perfect morning random,7,58
+1000000758,The traffic today was about average. Nothing unusual to report. #tech,neutral,traffic today average nothing unusual report tech,7,69
+1000000012,New episode of Ted Lasso is out and it's absolutely brilliant! 🔥,positive,new episode ted lasso absolutely brilliant,6,64
+1000000728,Checked the weather forecast. Looks like a mixed week ahead. #2024,neutral,checked weather forecast look like mixed week ahead 2024,9,66
+1000000062,So proud of myself for completing my workout today 💪 #fitness #random,positive,proud completing workout today fitness random,6,69
+1000000006,Awesome customer service from @Zomato today! Will definitely return!,positive,awesome customer service today definitely return,6,68
+1000000189,Can't stop smiling after watching The Batman! Must watch!! 😊 #random,positive,stop smiling watching batman must watch random,7,68
+1000000583,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #vibes,negative,stuck traffic hour absolutely ridiculous vibe,6,68
+1000000577,My headphones stopped working after just 2 days. Total waste of money 😡 #mood,negative,headphone stopped working day total waste money mood,8,77
+1000000238,So proud of myself for completing my workout today 💪 #fitness #daily,positive,proud completing workout today fitness daily,6,68
+1000000399,The ramen was cold and tasteless. Will never order from there again 🤢,negative,ramen cold tasteless never order,5,69
+1000000793,Reading about technology lately. Interesting subject to look into. #tech,neutral,reading technology lately interesting subject look tech,7,72
+1000000589,The curry was cold and tasteless. Will never order from there again 🤢,negative,curry cold tasteless never order,5,69
+1000000382,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #random,negative,stuck traffic hour absolutely ridiculous random,6,69
+1000000089,So proud of myself for completing my workout today 💪 #fitness #thoughts,positive,proud completing workout today fitness thought,6,71
+1000000967,Rain outside today. Might stay in and read something #tech,neutral,rain outside today might stay read something tech,8,58
+1000000077,My team just won the match! We are the champions! 🏆 #2024,positive,team match champion 2024,4,57
+1000000223,Just had the most amazing salad ever! Absolutely loved it! 😍 #random,positive,amazing salad ever absolutely loved random,6,68
+1000000695,Checked the weather forecast. Looks like a mixed week ahead. #thoughts,neutral,checked weather forecast look like mixed week ahead thought,9,70
+1000000769,The new update for the app is available. Will check it out later. #vibes,neutral,new update app available check later vibe,7,72
+1000000183,Feeling so blessed today! Life is beautiful 🌟 #grateful #2024,positive,feeling blessed today life beautiful grateful 2024,7,61
+1000000919,Just updated my resume. Looking at a few options for the future. #food,neutral,updated resume looking option future food,6,70
+1000000818,The new update for the app is available. Will check it out later. #life,neutral,new update app available check later life,7,71
+1000000558,The sushi was cold and tasteless. Will never order from there again 🤢,negative,sushi cold tasteless never order,5,69
+1000000224,Feeling so blessed today! Life is beautiful 🌟 #grateful #tech,positive,feeling blessed today life beautiful grateful tech,7,61
+1000000495,Worst experience ever at the gym. Never going back! So disappointed 😤 #vibes,negative,worst experience ever gym never going back disappointed vibe,9,76
+1000001000,Reading about economics lately. Interesting subject to look into. #daily,neutral,reading economics lately interesting subject look daily,7,72
+1000000141,Delicious homemade tacos for dinner tonight! Love cooking 🍽️ #tech,positive,delicious homemade taco dinner tonight love cooking tech,8,66
+1000000168,Big shoutout to @helpdesk for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,68
+1000000312,Delicious homemade salad for dinner tonight! Love cooking 🍽️ #vibes,positive,delicious homemade salad dinner tonight love cooking vibe,8,67
+1000000056,Thankful for all the wonderful people in my life ❤️ #blessed #2024,positive,thankful wonderful people life blessed 2024,6,66
+1000000332,Finally got my bag! Best purchase ever! So happy right now 🎉 #vibes,positive,finally got bag best purchase ever happy right vibe,9,67
+1000000135,This song is on repeat all day! Absolutely obsessed 🎵 #thoughts,positive,song repeat day absolutely obsessed thought,6,63
+1000000537,The pasta was cold and tasteless. Will never order from there again 🤢,negative,pasta cold tasteless never order,5,69
+1000000401,Overcharged at the hotel and they refuse to give a refund. Awful! #thoughts,negative,overcharged hotel refuse give refund awful thought,7,75
+1000000665,My bag stopped working after just 2 days. Total waste of money 😡 #2024,negative,bag stopped working day total waste money 2024,8,70
+1000000945,The train was on time today. Arrived as expected. #2024,neutral,train time today arrived expected 2024,6,55
+1000000216,Thankful for all the wonderful people in my life ❤️ #blessed #daily,positive,thankful wonderful people life blessed daily,6,67
+1000000910,"Waiting at the doctor's office. Routine checkup, nothing special. #life",neutral,waiting doctor office routine checkup nothing special life,8,71
+1000000760,The traffic today was about average. Nothing unusual to report. #2024,neutral,traffic today average nothing unusual report 2024,7,69
+1000000299,Just had the most amazing salad ever! Absolutely loved it! 😍 #vibes,positive,amazing salad ever absolutely loved vibe,6,67
+1000000221,Just had the most amazing sandwich ever! Absolutely loved it! 😍 #trending,positive,amazing sandwich ever absolutely loved trending,6,73
+1000000704,The train was on time today. Arrived as expected. #random,neutral,train time today arrived expected random,6,57
+1000000150,Coffee + good music + sunshine = perfect morning ☕ #tech,positive,coffee good music sunshine perfect morning tech,7,56
+1000000842,Cooked sushi for the first time. It was an okay experience. #trending,neutral,cooked sushi first time okay experience trending,7,69
+1000000512,My shoes stopped working after just 2 days. Total waste of money 😡 #life,negative,shoe stopped working day total waste money life,8,72
+1000000149,Just finished 1984 and wow... what a masterpiece! 📚 #reading #mood,positive,finished 1984 wow masterpiece reading mood,6,66
+1000000324,My team just won the match! We are the champions! 🏆 #life,positive,team match champion life,4,57
+1000000552,Terrible weather ruining all my weekend plans. So frustrating! ⛈️ #tech,negative,terrible weather ruining weekend plan frustrating tech,7,71
+1000000130,Just had the most amazing pasta ever! Absolutely loved it! 😍 #life,positive,amazing pasta ever absolutely loved life,6,66
+1000000820,Just updated my resume. Looking at a few options for the future. #trending,neutral,updated resume looking option future trending,6,74
+1000000971,Rain outside today. Might stay in and read something #daily,neutral,rain outside today might stay read something daily,8,59
+1000000787,Attended a seminar on climate change today. Had some useful information.,neutral,attended seminar climate change today useful information,7,72
+1000000920,The new update for the app is available. Will check it out later. #random,neutral,new update app available check later random,7,73
+1000000954,The new update for the app is available. Will check it out later. #tech,neutral,new update app available check later tech,7,71
+1000000349,My camera stopped working after just 2 days. Total waste of money 😡 #tech,negative,camera stopped working day total waste money tech,8,73
+1000000990,Rain outside today. Might stay in and read something #trending,neutral,rain outside today might stay read something trending,8,62
+1000000298,Delicious homemade biryani for dinner tonight! Love cooking 🍽️ #2024,positive,delicious homemade biryani dinner tonight love cooking 2024,8,68
+1000000914,Working from home today. Another regular day at the desk. #trending,neutral,working home today another regular day desk trending,8,67
+1000000805,The train was on time today. Arrived as expected. #thoughts,neutral,train time today arrived expected thought,6,59
+1000000997,Cooked sushi for the first time. It was an okay experience. #random,neutral,cooked sushi first time okay experience random,7,67
+1000000616,Overcharged at the airport and they refuse to give a refund. Awful! #random,negative,overcharged airport refuse give refund awful random,7,75
+1000000230,Feeling so blessed today! Life is beautiful 🌟 #grateful #daily,positive,feeling blessed today life beautiful grateful daily,7,62
+1000000093,Delicious homemade salad for dinner tonight! Love cooking 🍽️ #mood,positive,delicious homemade salad dinner tonight love cooking mood,8,66
+1000000921,Reading about sports lately. Interesting subject to look into. #mood,neutral,reading sport lately interesting subject look mood,7,68
+1000000226,So proud of myself for completing my workout today 💪 #fitness #trending,positive,proud completing workout today fitness trending,6,71
+1000000288,Can't stop smiling after watching Top Gun! Must watch!! 😊 #food,positive,stop smiling watching top gun must watch food,8,63
+1000000030,Delicious homemade pasta for dinner tonight! Love cooking 🍽️ #mood,positive,delicious homemade pasta dinner tonight love cooking mood,8,66
+1000000446,So tired of all the negativity and drama everywhere. Exhausted 😔 #thoughts,negative,tired negativity drama everywhere exhausted thought,6,74
+1000000250,Finally got my laptop! Best purchase ever! So happy right now 🎉 #tech,positive,finally got laptop best purchase ever happy right tech,9,69
+1000000554,Overcharged at the restaurant and they refuse to give a refund. Awful! #random,negative,overcharged restaurant refuse give refund awful random,7,78
+1000000119,Had an incredible time at the gym today! Highly recommend it! ❤️,positive,incredible time gym today highly recommend,6,64
+1000000789,"Waiting at the doctor's office. Routine checkup, nothing special. #2024",neutral,waiting doctor office routine checkup nothing special 2024,8,71
+1000000972,The train was on time today. Arrived as expected. #life,neutral,train time today arrived expected life,6,55
+1000000562,Worst experience ever at the restaurant. Never going back! So disappointed 😤 #daily,negative,worst experience ever restaurant never going back disappointed daily,9,83
+1000000090,Big shoutout to @service for being so helpful and kind! You rock! 💪,positive,big shoutout helpful kind rock,5,67
+1000000033,Can't stop smiling after watching Inception! Must watch!! 😊 #tech,positive,stop smiling watching inception must watch tech,7,65
+1000000047,Just finished The Power of Now and wow... what a masterpiece! 📚 #reading #trending,positive,finished power wow masterpiece reading trending,6,82
+1000000018,Can't stop smiling after watching Inception! Must watch!! 😊 #vibes,positive,stop smiling watching inception must watch vibe,7,66
+1000000193,Feeling so blessed today! Life is beautiful 🌟 #grateful #mood,positive,feeling blessed today life beautiful grateful mood,7,61
+1000000424,Overcharged at the mall and they refuse to give a refund. Awful! #life,negative,overcharged mall refuse give refund awful life,7,70
+1000000463,Can't believe how terrible the service was at @Zomato. Avoid at all costs!,negative,believe terrible service avoid cost,5,74
+1000000468,So tired of all the negativity and drama everywhere. Exhausted 😔 #vibes,negative,tired negativity drama everywhere exhausted vibe,6,71
+1000000103,Finally got my bag! Best purchase ever! So happy right now 🎉 #tech,positive,finally got bag best purchase ever happy right tech,9,66
+1000000730,The traffic today was about average. Nothing unusual to report. #life,neutral,traffic today average nothing unusual report life,7,69
+1000000485,So tired of all the negativity and drama everywhere. Exhausted 😔 #food,negative,tired negativity drama everywhere exhausted food,6,70
+1000000241,Finally got my bag! Best purchase ever! So happy right now 🎉 #random,positive,finally got bag best purchase ever happy right random,9,68
+1000000351,Overcharged at the cafe and they refuse to give a refund. Awful! #life,negative,overcharged cafe refuse give refund awful life,7,70
+1000000952,Working from home today. Another regular day at the desk. #random,neutral,working home today another regular day desk random,8,65
+1000000802,Cooked sushi for the first time. It was an okay experience. #thoughts,neutral,cooked sushi first time okay experience thought,7,69
+1000000266,This song is on repeat all day! Absolutely obsessed 🎵 #2024,positive,song repeat day absolutely obsessed 2024,6,59
+1000000206,Just finished 1984 and wow... what a masterpiece! 📚 #reading #thoughts,positive,finished 1984 wow masterpiece reading thought,6,70
+1000000968,The new update for the app is available. Will check it out later. #daily,neutral,new update app available check later daily,7,72
+1000000191,Feeling so blessed today! Life is beautiful 🌟 #grateful #life,positive,feeling blessed today life beautiful grateful life,7,61
+1000000897,Checked the weather forecast. Looks like a mixed week ahead. #life,neutral,checked weather forecast look like mixed week ahead life,9,66
+1000000965,The traffic today was about average. Nothing unusual to report. #trending,neutral,traffic today average nothing unusual report trending,7,73
+1000000671,Just woke up. Thinking about what to have for breakfast today. #random,neutral,woke thinking breakfast today random,5,70
+1000000100,Finally got my camera! Best purchase ever! So happy right now 🎉 #2024,positive,finally got camera best purchase ever happy right 2024,9,69
+1000000173,Delicious homemade sushi for dinner tonight! Love cooking 🍽️ #tech,positive,delicious homemade sushi dinner tonight love cooking tech,8,66
+1000000800,Reading about economics lately. Interesting subject to look into. #mood,neutral,reading economics lately interesting subject look mood,7,71
+1000000276,Feeling so blessed today! Life is beautiful 🌟 #grateful #vibes,positive,feeling blessed today life beautiful grateful vibe,7,62
+1000000587,Worst experience ever at the restaurant. Never going back! So disappointed 😤 #trending,negative,worst experience ever restaurant never going back disappointed trending,9,86
+1000000824,The new update for the app is available. Will check it out later. #food,neutral,new update app available check later food,7,71
+1000000310,Awesome customer service from @support today! Will definitely return!,positive,awesome customer service today definitely return,6,69
+1000000170,So proud of myself for completing my workout today 💪 #fitness #tech,positive,proud completing workout today fitness tech,6,67
+1000000083,Can't stop smiling after watching Dune! Must watch!! 😊 #vibes,positive,stop smiling watching dune must watch vibe,7,61
+1000000890,Just woke up. Thinking about what to have for breakfast today. #tech,neutral,woke thinking breakfast today tech,5,68
+1000000729,Cooked salad for the first time. It was an okay experience. #trending,neutral,cooked salad first time okay experience trending,7,69
+1000000095,New episode of Stranger Things is out and it's absolutely brilliant! 🔥,positive,new episode stranger thing absolutely brilliant,6,70
+1000000166,Delicious homemade sushi for dinner tonight! Love cooking 🍽️ #daily,positive,delicious homemade sushi dinner tonight love cooking daily,8,67
+1000000679,Attended a seminar on healthcare today. Had some useful information.,neutral,attended seminar healthcare today useful information,6,68
+1000000254,Feeling so blessed today! Life is beautiful 🌟 #grateful #food,positive,feeling blessed today life beautiful grateful food,7,61
+1000000261,Just finished Atomic Habits and wow... what a masterpiece! 📚 #reading #2024,positive,finished atomic habit wow masterpiece reading 2024,7,75
+1000000698,Cooked tacos for the first time. It was an okay experience. #vibes,neutral,cooked taco first time okay experience vibe,7,66
+1000000467,My phone stopped working after just 2 days. Total waste of money 😡 #thoughts,negative,phone stopped working day total waste money thought,8,76
+1000000268,Can't stop smiling after watching Interstellar! Must watch!! 😊 #mood,positive,stop smiling watching interstellar must watch mood,7,68
+1000000724,Rain outside today. Might stay in and read something #life,neutral,rain outside today might stay read something life,8,58
+1000000966,Attended a seminar on sports today. Had some useful information.,neutral,attended seminar sport today useful information,6,64
+1000000667,Overcharged at the mall and they refuse to give a refund. Awful! #vibes,negative,overcharged mall refuse give refund awful vibe,7,71
+1000000522,Can't believe how terrible the service was at @support. Avoid at all costs!,negative,believe terrible service avoid cost,5,75
+1000000740,Cooked biryani for the first time. It was an okay experience. #thoughts,neutral,cooked biryani first time okay experience thought,7,71
+1000000790,Cooked salad for the first time. It was an okay experience. #tech,neutral,cooked salad first time okay experience tech,7,65
+1000000167,Just finished The Alchemist and wow... what a masterpiece! 📚 #reading #vibes,positive,finished alchemist wow masterpiece reading vibe,6,76
+1000000128,Finally got my phone! Best purchase ever! So happy right now 🎉 #trending,positive,finally got phone best purchase ever happy right trending,9,72
+1000000073,This song is on repeat all day! Absolutely obsessed 🎵 #trending,positive,song repeat day absolutely obsessed trending,6,63
+1000000316,So proud of myself for completing my workout today 💪 #fitness #mood,positive,proud completing workout today fitness mood,6,67
+1000000415,Worst experience ever at the hotel. Never going back! So disappointed 😤 #life,negative,worst experience ever hotel never going back disappointed life,9,77
+1000000883,Reading about technology lately. Interesting subject to look into. #thoughts,neutral,reading technology lately interesting subject look thought,7,76
+1000000014,Just had the most amazing sushi ever! Absolutely loved it! 😍 #thoughts,positive,amazing sushi ever absolutely loved thought,6,70
+1000000342,So tired of all the negativity and drama everywhere. Exhausted 😔 #2024,negative,tired negativity drama everywhere exhausted 2024,6,70
+1000000953,Checked the weather forecast. Looks like a mixed week ahead. #trending,neutral,checked weather forecast look like mixed week ahead trending,9,70
+1000000964,Checked the weather forecast. Looks like a mixed week ahead. #daily,neutral,checked weather forecast look like mixed week ahead daily,9,67
+1000000576,Overcharged at the restaurant and they refuse to give a refund. Awful! #mood,negative,overcharged restaurant refuse give refund awful mood,7,76
+1000000308,Finally got my watch! Best purchase ever! So happy right now 🎉 #daily,positive,finally got watch best purchase ever happy right daily,9,69
+1000000086,Just finished The Alchemist and wow... what a masterpiece! 📚 #reading #tech,positive,finished alchemist wow masterpiece reading tech,6,75
+1000000160,This song is on repeat all day! Absolutely obsessed 🎵 #daily,positive,song repeat day absolutely obsessed daily,6,60
+1000000779,The traffic today was about average. Nothing unusual to report. #random,neutral,traffic today average nothing unusual report random,7,71
+1000000518,Worst experience ever at the gym. Never going back! So disappointed 😤 #mood,negative,worst experience ever gym never going back disappointed mood,9,75
+1000000433,Stuck in traffic for 3 hours. This is absolutely ridiculous 😠 #tech,negative,stuck traffic hour absolutely ridiculous tech,6,67
+1000000483,Another sleepless night. Feeling drained and completely hopeless 😔 #food,negative,another sleepless night feeling drained completely hopeless food,8,72
+1000000801,Cooked biryani for the first time. It was an okay experience. #daily,neutral,cooked biryani first time okay experience daily,7,68
+1000000435,Worst experience ever at the cafe. Never going back! So disappointed 😤 #vibes,negative,worst experience ever cafe never going back disappointed vibe,9,77
+1000000319,My team just won the match! We are the champions! 🏆 #random,positive,team match champion random,4,59
+1000000437,Can't believe how terrible the service was at @helpdesk. Avoid at all costs!,negative,believe terrible service avoid cost,5,76
+1000000242,Awesome customer service from @service today! Will definitely return!,positive,awesome customer service today definitely return,6,69
+1000000563,Can't believe how terrible the service was at @service. Avoid at all costs!,negative,believe terrible service avoid cost,5,75
+1000000129,Finally got my camera! Best purchase ever! So happy right now 🎉 #thoughts,positive,finally got camera best purchase ever happy right thought,9,73
+1000000504,Broke my favorite headphones today. Just my luck. Nothing goes right 😞,negative,broke favorite headphone today luck nothing go right,8,70
+1000000067,Just had the most amazing sandwich ever! Absolutely loved it! 😍 #food,positive,amazing sandwich ever absolutely loved food,6,69
+1000000645,The pizza was cold and tasteless. Will never order from there again 🤢,negative,pizza cold tasteless never order,5,69
+1000000188,Can't stop smiling after watching Dune! Must watch!! 😊 #thoughts,positive,stop smiling watching dune must watch thought,7,64

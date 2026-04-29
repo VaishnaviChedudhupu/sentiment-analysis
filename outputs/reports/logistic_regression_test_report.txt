@@ -1,0 +1,20 @@
+=======================================================
+  Logistic Regression — Test Set Evaluation
+=======================================================
+
+Accuracy  : 97.33%
+Macro P   : 97.53%
+Macro R   : 97.22%
+Macro F1  : 97.30%
+Macro AUC : 1.0000
+
+              precision    recall  f1-score   support
+
+    negative       1.00      0.95      0.97        20
+     neutral       0.93      1.00      0.96        25
+    positive       1.00      0.97      0.98        30
+
+    accuracy                           0.97        75
+   macro avg       0.98      0.97      0.97        75
+weighted avg       0.98      0.97      0.97        75
+
